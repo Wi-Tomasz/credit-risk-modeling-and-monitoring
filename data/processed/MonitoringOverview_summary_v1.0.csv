@@ -1,0 +1,6 @@
+Obszar,Status,Rekomendacja,Report_Date,Data_As_Of,Model_Name,PD_Model_Version,Report_Version,Notebook
+Dane / Drift (PSI),OK,Brak istotnego driftu,2025-12-31,2025-01-31,MonitoringOverview,lgbm_hybrid_v1,v1.0,00_monitoring_overview
+Model PD – dyskryminacja,OK,Stabilna moc dyskryminacyjna,2025-12-31,2025-01-31,MonitoringOverview,lgbm_hybrid_v1,v1.0,00_monitoring_overview
+Model PD – kalibracja,OK,Brak istotnego biasu,2025-12-31,2025-01-31,MonitoringOverview,lgbm_hybrid_v1,v1.0,00_monitoring_overview
+ECL (IFRS 9),WATCH,Umiarkowany bias – monitoring,2025-12-31,2025-01-31,MonitoringOverview,lgbm_hybrid_v1,v1.0,00_monitoring_overview
+Koncentracja portfela (HHI),OK,Brak istotnej koncentracji,2025-12-31,2025-01-31,MonitoringOverview,lgbm_hybrid_v1,v1.0,00_monitoring_overview

@@ -1,0 +1,4 @@
+date,model,scenario,PD_portfolio,ECL_portfolio
+2025-12-31,CreditPortfolioView,base,0.0532373685932907,5959779081.778966
+2025-12-31,CreditPortfolioView,adverse,0.08010405963310506,8967432305.193233
+2025-12-31,CreditPortfolioView,severe,0.16790986768751748,18797054465.882393

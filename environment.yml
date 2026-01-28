@@ -1,0 +1,17 @@
+name: credit-risk
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - scikit-learn
+  - lightgbm
+  - scipy
+  - statsmodels
+  - shap
+  - plotly
+  - dash
+  - pyyaml
+  - sqlalchemy
+  - jupyter

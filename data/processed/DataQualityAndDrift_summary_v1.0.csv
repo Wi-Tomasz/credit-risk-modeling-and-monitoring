@@ -1,0 +1,5 @@
+Metric,Value,Status,Report_Date,Data_As_Of,Model_Name,PD_Model_Version,Report_Version,Notebook
+PSI – PD,0.00034508481245762066,OK,2025-12-31,2025-01-31,DataQualityAndDrift,lgbm_hybrid_v1,v1.0,01_data_quality_and_drift
+PSI – Macro (avg),0.7860781488289281,ACTION,2025-12-31,2025-01-31,DataQualityAndDrift,lgbm_hybrid_v1,v1.0,01_data_quality_and_drift
+Max PSI feature,0.0010986625731179921,OK,2025-12-31,2025-01-31,DataQualityAndDrift,lgbm_hybrid_v1,v1.0,01_data_quality_and_drift
+Max missing delta,0.005687925546774553,OK,2025-12-31,2025-01-31,DataQualityAndDrift,lgbm_hybrid_v1,v1.0,01_data_quality_and_drift

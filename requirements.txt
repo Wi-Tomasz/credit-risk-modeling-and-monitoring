@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+scipy
+statsmodels
+shap
+plotly
+dash
+pyyaml
+sqlalchemy
+mysql-connector-python
+matplotlib
+seaborn
+jupyter

@@ -1,0 +1,2 @@
+model,rho,nu,transition_matrix,rating_mapping,simulation_paths,sample_size
+CreditMetrics_t_copula,0.2,5,BIS,benchmark_PD,1000,10000

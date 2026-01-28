@@ -1,0 +1,11 @@
+data:
+  raw: data/raw
+  processed: data/processed
+  macro: data/macro
+
+models:
+  pd: models/pd
+  portfolio: models/portfolio
+  kmv: models/kmv
+
+monitoring: monitoring

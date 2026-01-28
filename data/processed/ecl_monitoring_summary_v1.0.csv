@@ -1,0 +1,9 @@
+Metric,Value,Model_Name,PD_Model_Version,Model_Version,Report_Date,Data_As_Of,Report_Version,Notebook
+Total ECL,8.337.429.918.45,ECLModel,lgbm_hybrid_v1,ECL_IFRS9,2025-12-31,2025-01-31,v1.0,03_ecl_monitoring
+ECL Bias,-39.79%,ECLModel,lgbm_hybrid_v1,ECL_IFRS9,2025-12-31,2025-01-31,v1.0,03_ecl_monitoring
+PSI ECL,0.000,ECLModel,lgbm_hybrid_v1,ECL_IFRS9,2025-12-31,2025-01-31,v1.0,03_ecl_monitoring
+KS ECL,0.000,ECLModel,lgbm_hybrid_v1,ECL_IFRS9,2025-12-31,2025-01-31,v1.0,03_ecl_monitoring
+Stage 2 Share,43.76%,ECLModel,lgbm_hybrid_v1,ECL_IFRS9,2025-12-31,2025-01-31,v1.0,03_ecl_monitoring
+HHI,0.0000,ECLModel,lgbm_hybrid_v1,ECL_IFRS9,2025-12-31,2025-01-31,v1.0,03_ecl_monitoring
+Overlay Flag,True,ECLModel,lgbm_hybrid_v1,ECL_IFRS9,2025-12-31,2025-01-31,v1.0,03_ecl_monitoring
+MRM Decision, ACTION,ECLModel,lgbm_hybrid_v1,ECL_IFRS9,2025-12-31,2025-01-31,v1.0,03_ecl_monitoring

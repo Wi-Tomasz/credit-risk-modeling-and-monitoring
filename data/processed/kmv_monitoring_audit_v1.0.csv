@@ -1,0 +1,13 @@
+Metric,Value,Model_Name,PD_Model_Version,Model_Version,Report_Date,Data_As_Of,Report_Version,Notebook,Owner_Model,Owner_Monitoring
+Mean_EDF,0.003697401435939291,KMV,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,08_kmv_monitoring.ipynb,Credit Risk Analytics,Model Risk Management
+EDF_p99,0.0264916529780347,KMV,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,08_kmv_monitoring.ipynb,Credit Risk Analytics,Model Risk Management
+PSI_EDF,9.901859304707802e-05,KMV,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,08_kmv_monitoring.ipynb,Credit Risk Analytics,Model Risk Management
+Mean_DD,3.6355138731873304,KMV,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,08_kmv_monitoring.ipynb,Credit Risk Analytics,Model Risk Management
+Spearman_EDF_vs_PD,0.9958859394139165,KMV,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,08_kmv_monitoring.ipynb,Credit Risk Analytics,Model Risk Management
+KS_stat_EDF,0.0033384048147545586,KMV,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,08_kmv_monitoring.ipynb,Credit Risk Analytics,Model Risk Management
+KS_p_value,0.6412754180854727,KMV,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,08_kmv_monitoring.ipynb,Credit Risk Analytics,Model Risk Management
+EL,360881119.95200896,KMV,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,08_kmv_monitoring.ipynb,Credit Risk Analytics,Model Risk Management
+UL,551254548.5292956,KMV,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,08_kmv_monitoring.ipynb,Credit Risk Analytics,Model Risk Management
+VaR99,2759598150.948001,KMV,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,08_kmv_monitoring.ipynb,Credit Risk Analytics,Model Risk Management
+HHI_capital,1.2703460510230342e-05,KMV,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,08_kmv_monitoring.ipynb,Credit Risk Analytics,Model Risk Management
+Overall_Status,OK,KMV,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,08_kmv_monitoring.ipynb,Credit Risk Analytics,Model Risk Management

@@ -1,0 +1,5 @@
+Obszar,Status,Komentarz,Model_Name,PD_Model_Version,Model_Version,Report_Date,Data_As_Of,Report_Version,Notebook,Owner_Model,Owner_Monitoring
+EL / UL sanity,ACTION,UL dodatnie,CreditRiskPlus,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,06_creditriskplus_monitoring.ipynb,Credit Risk Analytics,Model Risk Management
+MC vs PGF consistency,OK,Max diff = 0.0%,CreditRiskPlus,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,06_creditriskplus_monitoring.ipynb,Credit Risk Analytics,Model Risk Management
+Risk concentration (HHI),ACTION,HHI = 0.205,CreditRiskPlus,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,06_creditriskplus_monitoring.ipynb,Credit Risk Analytics,Model Risk Management
+VaR stability,N/A,ΔVaR99 = nan%,CreditRiskPlus,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,06_creditriskplus_monitoring.ipynb,Credit Risk Analytics,Model Risk Management

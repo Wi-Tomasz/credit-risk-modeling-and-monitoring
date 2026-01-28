@@ -1,0 +1,5 @@
+percentile,loss,date,model
+0.5,369057770.10000026,2025-12-31,CreditMetrics_non_copula
+0.9,382002597.7200003,2025-12-31,CreditMetrics_non_copula
+0.95,384817131.4500003,2025-12-31,CreditMetrics_non_copula
+0.99,391180955.0940006,2025-12-31,CreditMetrics_non_copula

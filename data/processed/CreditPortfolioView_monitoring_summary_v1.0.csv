@@ -1,0 +1,2 @@
+Model_Name,PD_Model_Version,Model_Version,Report_Date,Data_As_Of,Report_Version,Notebook,Owner_Model,Owner_Monitoring,Overall_Status,Mean_PD_Shift,Max_ECL_Multiplier,Macro_Params_Unstable,Monotonicity_OK,Use_Test_Passed
+CreditPortfolioView,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,07_cpv_monitoring.ipynb,Credit Risk Analytics,Model Risk Management,ACTION,-0.027874392273296113,3.1539851071579594,4,True,True

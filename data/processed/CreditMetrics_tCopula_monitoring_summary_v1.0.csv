@@ -1,0 +1,7 @@
+Monitoring_Area,Key_Metric,Value,Status,Model_Name,PD_Model_Version,Model_Version,Report_Date,Data_As_Of,Report_Version,Notebook,Owner_Model,Owner_Monitoring
+Portfolio Risk Level,EL / VaR / EC,"EL=35831694619.67, VaR99=55725599997.72, EC=19893905378.05",ACTION,CreditMetrics_tCopula,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,05_creditmetrics_t_copula_monitoring,Credit Risk Analytics,Model Risk Management
+Dependence Structure,rho / nu,"rho=0.20, nu=5.0",OK,CreditMetrics_tCopula,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,05_creditmetrics_t_copula_monitoring,Credit Risk Analytics,Model Risk Management
+Tail Risk,Visual Loss Distribution / QQ,Visual check,OK,CreditMetrics_tCopula,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,05_creditmetrics_t_copula_monitoring,Credit Risk Analytics,Model Risk Management
+Capital Allocation,HHI / Effective N,"HHI=0.000, EN=6,869",OK,CreditMetrics_tCopula,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,05_creditmetrics_t_copula_monitoring,Credit Risk Analytics,Model Risk Management
+ΔVaR QoQ,VaR99 change,N/A,N/A,CreditMetrics_tCopula,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,05_creditmetrics_t_copula_monitoring,Credit Risk Analytics,Model Risk Management
+Governance,Use Test / Scope,Economic Capital / Stress Testing,OK,CreditMetrics_tCopula,lgbm_hybrid_v1,v1.0,2025-12-31,2025-01-31,v1.0,05_creditmetrics_t_copula_monitoring,Credit Risk Analytics,Model Risk Management

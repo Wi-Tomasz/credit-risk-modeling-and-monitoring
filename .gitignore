@@ -1,0 +1,16 @@
+# dane
+data\kaggle_home_credit
+
+# notebook checkpoints
+.ipynb_checkpoints/
+
+# środowiska
+venv/
+.env
+
+# cache
+__pycache__/
+*.pyc
+
+# system
+.DS_Store

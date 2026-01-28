@@ -1,0 +1,2 @@
+date,model,scenario,backtest_type,MAE_PD,RMSE_PD,Bias_PD,MAPE_ECL,RMSE_ECL,kupiec_exceptions,kupiec_N,kupiec_p_value
+2025-12-31,CreditPortfolioView,base,pd_ecl,0.0021155951386054874,0.002549911847942862,1.3725804451493354e-05,0.040902756584400915,10174454.089693353,,,

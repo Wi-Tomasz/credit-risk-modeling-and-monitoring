@@ -1,0 +1,9 @@
+Metric,Value,Threshold,Report_Date,Data_As_Of,Model_Name,PD_Model_Version,Report_Version,Notebook,Overall_Status,Comment
+AUC_baseline,0.824036141445949,>= 0.65,2025-12-31,2025-01-31,PDModel,lgbm_hybrid_v1,v1.0,02_pd_model_monitoring,OK,Model stabilny. Brak konieczności działań.
+AUC_monitoring,0.8235847281531891,>= 0.65,2025-12-31,2025-01-31,PDModel,lgbm_hybrid_v1,v1.0,02_pd_model_monitoring,OK,Model stabilny. Brak konieczności działań.
+AUC_drop,0.00045141329275999453,"{'ok': 0.03, 'alert': 0.05}",2025-12-31,2025-01-31,PDModel,lgbm_hybrid_v1,v1.0,02_pd_model_monitoring,OK,Model stabilny. Brak konieczności działań.
+KS_monitoring,0.4989129096828092,"{'ok': 0.3, 'alert': 0.25}",2025-12-31,2025-01-31,PDModel,lgbm_hybrid_v1,v1.0,02_pd_model_monitoring,OK,Model stabilny. Brak konieczności działań.
+PD_bias,0.011771185445647977,"{'ok': 0.1, 'alert': 0.2}",2025-12-31,2025-01-31,PDModel,lgbm_hybrid_v1,v1.0,02_pd_model_monitoring,OK,Model stabilny. Brak konieczności działań.
+Brier_score,0.06460780878622975,informacyjny,2025-12-31,2025-01-31,PDModel,lgbm_hybrid_v1,v1.0,02_pd_model_monitoring,OK,Model stabilny. Brak konieczności działań.
+PSI_PD_cal,0.00034508481245762066,"{'ok': 0.1, 'alert': 0.25}",2025-12-31,2025-01-31,PDModel,lgbm_hybrid_v1,v1.0,02_pd_model_monitoring,OK,Model stabilny. Brak konieczności działań.
+PSI_PD_raw,0.000494428462455724,"{'ok': 0.1, 'alert': 0.25}",2025-12-31,2025-01-31,PDModel,lgbm_hybrid_v1,v1.0,02_pd_model_monitoring,OK,Model stabilny. Brak konieczności działań.
